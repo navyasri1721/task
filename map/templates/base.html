@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Django Task</title>
+    <style>
+        body { margin: 0; font-family: Arial; }
+        nav {
+            background-color: #003366;
+            padding: 15px;
+        }
+        nav a {
+            color:white;
+            margin-right: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="/">Home</a>
+    <a href="/colleges/">Colleges</a>
+    <a href="/students/">Students</a>
+    <a href="#">Address</a>
+</nav>
+
+{% block content %}{% endblock %}
+
+</body>
+</html>
